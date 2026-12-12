@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/xyy-huu/makefun-session-expired/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/xyy-huu/makefun-session-expired/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-Your Session Has Expired: The One-Line Version That Hurts. Prints one painful session-expired line.
+An entry for make.fun's "Your Session Has Expired: The One-Line Version That Hurts" bounty. Session expiry is never just a logout; it is a small pile-up of losses, and this entry names every one of them in a single line.
 
 ## Run it
 
@@ -12,9 +12,7 @@ Your Session Has Expired: The One-Line Version That Hurts. Prints one painful se
 node main.ts
 ```
 
-Prints one line (145 characters):
-
-> Your session has expired. The form saved nothing, the code we emailed expired too, and your password is now an archaeology project. Log in again.
+The program prints one line: the full damage report, itemized with bureaucratic calm.
 
 ---
 
